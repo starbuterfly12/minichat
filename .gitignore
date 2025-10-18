@@ -1,0 +1,25 @@
+# --- Python / FastAPI ---
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.pytest_cache/
+backend/.DS_Store
+
+# Datos locales (no versionar PDFs ni vectores locales)
+backend/data/uploads/
+backend/data/qdrant_local/
+
+# --- Node / Nuxt ---
+frontend/frontend/node_modules/
+frontend/frontend/.nuxt/
+frontend/frontend/.output/
+frontend/frontend/.DS_Store
+
+# Environment (no subas tus llaves)
+*.env
+*.env.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
